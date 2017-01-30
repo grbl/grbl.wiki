@@ -1,0 +1,7 @@
+Basic movement
+------------------
+X10 
+Move X axis to 10
+
+X0 
+Move X axis to 0
