@@ -3,6 +3,8 @@
 *****
 _Welcome to the grbl wiki! Please feel free to modify these pages to help keep grbl up-to-date!_
 
+![Grbl Logo](https://github.com/gnea/gnea-Media/blob/master/Grbl%20Logo/Grbl%20Logo%20250px.png?raw=true)
+
 ### About Grbl
 Grbl is a free, open source, high performance software for controlling the motion of machines that move, that make things, or that make things move, and will run on a straight Arduino. If the maker movement was an industry, Grbl would be the industry standard.
 
@@ -25,7 +27,7 @@ _Grbl is an open-source project and fueled by the free-time of our intrepid admi
 
 Makers who do milling and need a nice, simple controller for their system that will run the ubiquitous Arduino Uno. People who loathe to clutter their space with legacy PC-towers just for the parallel-port. Tinkerers who need a controller written in tidy, modular C as a basis for their project.
 
-###Nice features
+### Nice features
 
 Grbl is ready for light duty production. We use it for all our milling, running it from our laptops using great user-written GUIs or with a simple console script (included) to stream the G-code. It is written in optimized C utilizing all the clever features of the Arduino's Atmega328p chips to achieve precise timing and asynchronous operation. It is able to maintain more than 30kHz step rate and delivers a clean, jitter free stream of control pulses.
 
@@ -63,11 +65,11 @@ The G-code interpreter implements a subset of the NIST rs274/ngc standard and is
 
 Most configuration options can be set at runtime and are saved in eeprom between sessions and even retained between different versions of Grbl as you upgrade the firmware. For descriptions of these G-codes, we follow the [NIST G-code guidelines](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.15.7813) and LinuxCNC.org also provides great documentation for these as well. [(G-codes)](http://www.linuxcnc.org/docs/2.5/html/gcode/gcode.html) [(M-codes)](http://www.linuxcnc.org/docs/2.5/html/gcode/m-code.html) [(Other codes)] (http://www.linuxcnc.org/docs/2.5/html/gcode/other-code.html) and the [Shapeoko wiki](http://www.shapeoko.com/wiki/index.php/G-Code) attempts to list all codes supported by Grbl with appropriate commentary.
 
-###Acceleration management
+### Acceleration management
 
 In the early days, Arduino-based CNC controllers did not have acceleration planning and couldn't run at full speed without some kind of easing. Grbl’s constant acceleration-management with look ahead planner solved this issue and has been replicated everywhere in the micro controller CNC world, from Marlin to TinyG. Grbl intentionally uses a simpler constant acceleration model, which is more than adequate for home CNC use. Because of this, we were able to invest our time optimizing our planning algorithms and making sure motions are solid and reliable. When the installation of all the feature sets we think are critical are complete and no longer requires us to modify our planner to accommodate them, we intend to research and implement more-advanced motion control algorithms, which are usually reserved for machines only with very high feed rates (i.e. pick-and-place) or in production environments. Lastly, here's a [link](http://onehossshay.wordpress.com/2011/09/24/improving_grbl_cornering_algorithm/) describing the basis of our high speed cornering algorithm so motions ease into the fastest feed rates and brake before sharp corners for fast yet jerk free operation. 
 
-###Limitations by design
+### Limitations by design
 
 We have limited G-code-support by design. This keeps the Grbl source code simple, lightweight, and flexible, as we continue to develop, improve, and maintain stability with each new feature. Grbl supports all the common operations encountered in output from CAM-tools, but leave some human G-coders frustrated. No variables, no tool databases, no functions, no canned cycles, no arithmetic and no control structures. Just the basic machine operations and capabilities. Anything more complex, we think interfaces can handle those quite easily and translate them for Grbl.
 
