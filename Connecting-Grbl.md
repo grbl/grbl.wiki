@@ -7,11 +7,11 @@ _This wiki is intended to provide various instructions on how to connect to grbl
 
 **Pin diagram for Grbl v0.8 and v0.9 with the traditional layout:** (NOTE: The probe A5 pin is only available in Grbl v0.9.)
 
-![Grbl Pin Diagram](https://dl.dropbox.com/u/2221997/Grbl_Pin_Diagram.png)
+![Grbl Pin Diagram](https://github.com/gnea/gnea-Media/blob/master/Grbl%20Help/Grbl_Pin_Diagram_v0.8.png?raw=true)
 
 **For Grbl v0.9 with variable spindle PWM ENABLED:** (NOTE: The Z-limit and the spindle enable pin are swapped, because we had to access the hardware PWM on D11 for variable spindle PWM output to work.) We are still updating this pin configuration at the moment by weighing future options. We'd like to only change the pins once. Stay tuned!
 
-![Grbl Pin Diagram with Variable Spindle PWM](https://dl.dropboxusercontent.com/u/2221997/Grbl_Pin_Diagram_v0.9.png)
+![Grbl Pin Diagram with Variable Spindle PWM](https://github.com/gnea/gnea-Media/blob/master/Grbl%20Help/Grbl_Pin_Diagram_v0.9+.png?raw=true)
 
 First, to connect your stepper motors to Grbl, you'll need some stepper motor drivers to power the steppers and connect your driver inputs to the Arduino controller pins. There are a number of drivers that can do this, available as fully pre-built, partially pre-built, or completely DIY. There are some examples farther down the page. The stepper drivers will need to share the stepper enable pin (D8) to their respective enable pins, while the direction and step pulse pins (D2-D7) will need to be connected to their respective pins on the drivers. Just make sure that all of your drivers and the Arduino share a common ground (star grounded with your motor driver power). This is about all you'll need to get started.
 
