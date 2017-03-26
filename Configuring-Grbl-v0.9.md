@@ -409,4 +409,4 @@ Please note that it's recommended to do a soft-reset before starting a job. This
 
 
 ## Other Resources:
-* **[DANK](http://dank.bengler.no/-/page/show/5474_configuringgrbl)** _Last updated 2/2011._ Only applies to grbl v0.6.
+ **[DANK](http://dank.bengler.no/-/pa*ge/show/5474_configuringgrbl)** _Last updated 2/2011._ Only applies to grbl v0.6.
