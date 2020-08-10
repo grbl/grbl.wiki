@@ -13,7 +13,7 @@
 
 ***
 
-#Grbl Interface
+# Grbl Interface
 
 The interface for Grbl is fairly simple and straightforward. We have taken steps to try to make it as easy as possible for new users to get started, and for GUI developers to write their own custom interfaces to Grbl.  
 
@@ -56,7 +56,7 @@ ctrl-x (reset Grbl)
 
 * Check out our [Configuring Grbl](https://github.com/grbl/grbl/wiki/Configuring-Grbl-v0.9) wiki page to find out what all of these commands mean and how to use them.
 
-#Grbl Response Meanings
+# Grbl Response Meanings
 
 Every G-code block sent to Grbl and Grbl system commands (excluding the real-time commands) will respond with how it went. This section will describe Grbl's responses and their meanings.
 
