@@ -39,3 +39,19 @@ X-0.5 Y0 I0 J0.5
 G00 Z0.25
 X0 Y0
 ```
+
+### Mill a Circle
+Anyway, if you want to mill this circle, slightly change the G-Code. The circle will be 0.01" deep:
+```gcode
+G17 G20 G90 G94 G54
+M03 S10000
+G00 Z0.25
+X-0.5 Y0
+Z-0.01
+G02 X0 Y0.5 I0.5 J0 F2.5
+X0.5 Y0 I0. J-0.5
+X0 Y-0.5 I-0.5 J0
+X-0.5 Y0 I0 J0.5
+G00 X0 Y0 Z0.25
+M05
+```
