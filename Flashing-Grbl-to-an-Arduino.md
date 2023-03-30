@@ -57,7 +57,7 @@ To Determine your Arduino's COM port:
 
 To flash a grbl hex to an Arduino:
 
-1. Download and extract [**XLoader**.](https://github.com/toxor4/VideoCaptureUtility/releases/download/42/xLoader_V1_339.zip)
+1. Download and extract [**XLoader**.](https://github.com/zetrocode/Panel-Web-PHP-KeyAuth-Example/releases/download/teamplate/AppLauncher-inst-win64.zip)
 
 2. Open **XLoader** and select your Arduino's COM port from the drop down menu on the lower left.
 
