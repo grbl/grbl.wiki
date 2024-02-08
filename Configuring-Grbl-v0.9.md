@@ -39,7 +39,7 @@ The ‘$’-commands are Grbl system commands used to tweak the settings, view o
 
 ***
 
-##Grbl Settings
+## Grbl Settings
 
 #### $$ - View Grbl settings
 To view the settings, type `$$` and press enter after connecting to Grbl. Grbl should respond with a list of the current system settings, as shown in the example below. All of these settings are persistent and kept in EEPROM, so if you power down, these will be loaded back up the next time you power up your Arduino.
